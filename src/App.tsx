@@ -1,7 +1,13 @@
 import Footer from "./components/Footer.tsx";
+import Navbar from "./components/Navbar.tsx";
 
 function App() {
-  return <Footer></Footer>;
+  return (
+    <>
+      <Navbar />
+      <Footer />
+    </>
+  );
 }
 
 export default App;
